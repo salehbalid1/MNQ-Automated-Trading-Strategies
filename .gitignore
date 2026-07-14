@@ -1,0 +1,48 @@
+# Operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors and IDEs
+.vscode/
+.idea/
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# NinjaTrader / .NET generated artifacts
+bin/
+obj/
+packages/
+*.dll
+*.exe
+*.pdb
+*.cache
+*.nupkg
+
+# Logs, local databases, and temporary files
+*.log
+*.db
+*.db-shm
+*.db-wal
+*.tmp
+*.temp
+*.bak
+*.swp
+~$*
+
+# Local test and optimization artifacts
+TestResults/
+BenchmarkDotNet.Artifacts/
+backtest-results/.cache/
+backtest-results/private/
+
+# Secrets and machine-specific configuration
+.env
+.env.*
+!.env.example
+*.key
+*.pfx
+secrets.*
