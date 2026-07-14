@@ -1,0 +1,7 @@
+# Keep public source and documentation line endings consistent across platforms.
+* text=auto eol=lf
+
+# Preserve conventional Windows endings for command scripts if they are added.
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
